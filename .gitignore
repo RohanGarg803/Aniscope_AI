@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+# Data is not committed: the catalog is ODbL-licensed upstream data and evidence may have its own terms.
+data/raw/*
+data/processed/*
+data/database/*
+!data/**/.gitkeep
