@@ -11,3 +11,4 @@ fastapi>=0.110             # web server for the final-design front end
 uvicorn>=0.29
 python-multipart>=0.0.9    # CSV upload in the web app
 httpx>=0.27                # tests only (FastAPI TestClient)
+spaces>=0.30              # Hugging Face Spaces (ZeroGPU) compatibility; no-op elsewhere
