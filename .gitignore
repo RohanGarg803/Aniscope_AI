@@ -4,8 +4,18 @@ __pycache__/
 venv/
 .env
 .pytest_cache/
-# Data is not committed: the catalog is ODbL-licensed upstream data and evidence may have its own terms.
-data/raw/*
-data/processed/*
+# Data: the catalog, Trends exports and processed trend store are committed.
+# The catalog is ODbL-licensed upstream data (Anime Offline Database) — keep attribution.
+# Too large for GitHub (>100 MB) or regenerated locally, so never committed:
+data/raw/reviews.csv
+data/processed/review_evidence.csv
+data/processed/analysis_cache*
+data/processed/aspect_evidence*
+data/processed/reviews_scored*
+data/processed/ml_sentiment_predictions*
 data/database/*
 !data/**/.gitkeep
+
+# Trained model artifacts are rebuilt with scripts/train_sentiment.py
+models/sentiment/*
+!models/sentiment/.gitkeep

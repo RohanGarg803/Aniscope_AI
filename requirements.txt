@@ -3,6 +3,7 @@ streamlit>=1.40,<2
 pandas>=2.1
 numpy>=1.26
 plotly>=5.20
+scikit-learn>=1.4          # trained sentiment model (TF-IDF + logistic regression); includes joblib
 vaderSentiment>=3.3.2,<4   # rule-based sentiment lexicon (optional: a built-in fallback is used without it)
 reportlab>=4.0             # PDF export (optional: Markdown/print still work without it)
 pytest>=8                  # tests only
