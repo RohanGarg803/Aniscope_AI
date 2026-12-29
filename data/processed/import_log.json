@@ -1,0 +1,72 @@
+[
+  {
+    "kind": "trend",
+    "file": "trends_india_batch_1.csv",
+    "rows_read": 305,
+    "rows_valid": 305,
+    "rejected": {},
+    "unmatched_titles": [],
+    "ambiguous_titles": {},
+    "duplicates_dropped": 0,
+    "notes": [
+      "Google Trends values are normalised 0–100 indices within one export, not search counts."
+    ],
+    "imported_at": "2026-10-24T15:42:58+00:00"
+  },
+  {
+    "kind": "trend",
+    "file": "trends_india_batch_2.csv",
+    "rows_read": 305,
+    "rows_valid": 305,
+    "rejected": {},
+    "unmatched_titles": [],
+    "ambiguous_titles": {},
+    "duplicates_dropped": 0,
+    "notes": [
+      "Google Trends values are normalised 0–100 indices within one export, not search counts."
+    ],
+    "imported_at": "2026-10-24T15:42:58+00:00"
+  },
+  {
+    "kind": "trend",
+    "file": "trends_india_batch_3.csv",
+    "rows_read": 305,
+    "rows_valid": 305,
+    "rejected": {},
+    "unmatched_titles": [],
+    "ambiguous_titles": {},
+    "duplicates_dropped": 0,
+    "notes": [
+      "Google Trends values are normalised 0–100 indices within one export, not search counts."
+    ],
+    "imported_at": "2026-10-24T15:42:58+00:00"
+  },
+  {
+    "kind": "trend",
+    "file": "trends_india_batch_4.csv",
+    "rows_read": 305,
+    "rows_valid": 305,
+    "rejected": {},
+    "unmatched_titles": [],
+    "ambiguous_titles": {},
+    "duplicates_dropped": 0,
+    "notes": [
+      "Google Trends values are normalised 0–100 indices within one export, not search counts."
+    ],
+    "imported_at": "2026-10-24T15:42:58+00:00"
+  },
+  {
+    "kind": "trend",
+    "file": "trends_india_batch_5.csv",
+    "rows_read": 305,
+    "rows_valid": 305,
+    "rejected": {},
+    "unmatched_titles": [],
+    "ambiguous_titles": {},
+    "duplicates_dropped": 0,
+    "notes": [
+      "Google Trends values are normalised 0–100 indices within one export, not search counts."
+    ],
+    "imported_at": "2026-10-24T15:42:58+00:00"
+  }
+]

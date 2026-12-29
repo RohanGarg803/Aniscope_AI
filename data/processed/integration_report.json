@@ -1,0 +1,163 @@
+{
+  "trends": {
+    "at": "2026-10-24T15:42:58",
+    "result": {
+      "files": [
+        {
+          "file": "trends_india_batch_1.csv",
+          "titles": [
+            "Attack on Titan",
+            "Bleach",
+            "Demon Slayer: Kimetsu no Yaiba",
+            "Naruto: Shippuden",
+            "One Piece"
+          ],
+          "date_min": "2021-10-01",
+          "date_max": "2026-10-01",
+          "rows_read": 305,
+          "valid": 305,
+          "missing_values": 0,
+          "zeros": 0,
+          "below_one": 0,
+          "rejected": {},
+          "unmatched": [],
+          "ambiguous": []
+        },
+        {
+          "file": "trends_india_batch_2.csv",
+          "titles": [
+            "Chainsaw Man",
+            "Dragon Ball Z",
+            "Hunter × Hunter",
+            "Jujutsu Kaisen",
+            "My Hero Academia"
+          ],
+          "date_min": "2021-10-01",
+          "date_max": "2026-10-01",
+          "rows_read": 305,
+          "valid": 305,
+          "missing_values": 0,
+          "zeros": 15,
+          "below_one": 0,
+          "rejected": {},
+          "unmatched": [],
+          "ambiguous": []
+        },
+        {
+          "file": "trends_india_batch_3.csv",
+          "titles": [
+            "Blue Box",
+            "Blue Lock",
+            "Haikyu!!",
+            "Kuroko's Basketball",
+            "Wind Breaker"
+          ],
+          "date_min": "2021-10-01",
+          "date_max": "2026-10-01",
+          "rows_read": 305,
+          "valid": 305,
+          "missing_values": 0,
+          "zeros": 82,
+          "below_one": 0,
+          "rejected": {},
+          "unmatched": [],
+          "ambiguous": []
+        },
+        {
+          "file": "trends_india_batch_4.csv",
+          "titles": [
+            "Dandadan",
+            "Frieren: Beyond Journey's End",
+            "Oshi no Ko",
+            "Solo Leveling",
+            "The Apothecary Diaries"
+          ],
+          "date_min": "2021-10-01",
+          "date_max": "2026-10-01",
+          "rows_read": 305,
+          "valid": 305,
+          "missing_values": 0,
+          "zeros": 139,
+          "below_one": 0,
+          "rejected": {},
+          "unmatched": [],
+          "ambiguous": []
+        },
+        {
+          "file": "trends_india_batch_5.csv",
+          "titles": [
+            "Dr. Stone",
+            "Mob Psycho 100",
+            "Spy × Family",
+            "Vinland Saga",
+            "Your Name."
+          ],
+          "date_min": "2021-10-01",
+          "date_max": "2026-10-01",
+          "rows_read": 305,
+          "valid": 305,
+          "missing_values": 0,
+          "zeros": 46,
+          "below_one": 0,
+          "rejected": {},
+          "unmatched": [],
+          "ambiguous": []
+        }
+      ],
+      "geo_note": "Geography 'India' was supplied on the command line (the files contain no geography column).",
+      "query_map_problems": []
+    }
+  },
+  "mal_mapping_audit": {
+    "at": "2026-10-24T15:43:01",
+    "result": {
+      "animes_unique_uids": 16216,
+      "uids_with_one_catalog_record": 16036,
+      "uids_with_several_catalog_records": 0,
+      "uids_not_in_catalog": 180,
+      "title_agreement_rate": 0.9946,
+      "title_disagreements_sample": [
+        [
+          2273,
+          "Mobile Suit Gundam Wing: Endless Waltz Movie",
+          "Shin Kidou Senki Gundam Wing: Endless Waltz Tokubetsu-hen"
+        ],
+        [
+          35507,
+          "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e (TV)",
+          "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e"
+        ],
+        [
+          30346,
+          "Doukyuusei (Movie)",
+          "Doukyuusei"
+        ],
+        [
+          26055,
+          "JoJo no Kimyou na Bouken Part 3: Stardust Crusaders 2nd Season",
+          "JoJo no Kimyou na Bouken Part 3: Stardust Crusaders - Egypt-hen"
+        ],
+        [
+          9252,
+          "Break Blade 3: Kyoujin no Kizu",
+          "Break Blade Movie 3: Kyoujin no Ato"
+        ],
+        [
+          40269,
+          "Kengan Ashura 2nd Season",
+          "Kengan Ashura Part 2"
+        ],
+        [
+          37141,
+          "Hataraku Saibou (TV)",
+          "Hataraku Saibou"
+        ],
+        [
+          40644,
+          "Miki no Mikoto (TV)",
+          "Miki no Mikoto (2020)"
+        ]
+      ]
+    }
+  }
+}
