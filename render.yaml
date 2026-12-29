@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: aniscope-ai
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-web.txt
+    startCommand: python run_web.py
+    healthCheckPath: /api/status
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.1

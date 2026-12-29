@@ -1,0 +1,9 @@
+# Minimal set for the hosted web app (no Streamlit, no test tools)
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+vaderSentiment>=3.3.2,<4
+reportlab>=4.0
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9

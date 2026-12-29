@@ -65,6 +65,15 @@ The app opens at http://localhost:8501. If the catalog is missing, the Command C
 
 **Tests:** `python -m pytest -q`
 
+
+## Deploy online (free)
+
+**Render (easiest):** sign in at render.com → **New → Blueprint** → paste this repo's URL → **Apply**. `render.yaml` sets everything up (installs `requirements-web.txt`, starts `python run_web.py`, health check `/api/status`). The site goes live at `https://aniscope-ai.onrender.com` (or similar) in a few minutes. Free instances sleep after 15 minutes idle; the first visit then takes ~1 minute to wake.
+
+**Hugging Face Spaces / Railway / any Docker host:** use the included `Dockerfile` (listens on `$PORT`, default 7860).
+
+Notes: the hosted app uses the data committed in `data/`. `reviews.csv` (683 MB) is not in the repo, so review-based screens show their "no linked review evidence" state online until a review store is added. The workspace file is reset whenever the host restarts.
+
 ## 2. Screens
 
 | Screen | What it does | Needs |
