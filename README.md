@@ -98,11 +98,31 @@ python scripts\fetch_anilist_reviews.py --ids 154587 21 --per-title 25 --out dat
 
 AniList ids are in the catalog's `anilist.co/anime/<id>` source links. Then Audience Intelligence → **Import review evidence**. Reviews link to the catalog by `anime_id`, MAL id, AniList id, or exact title. *This script could not be run in the build environment (network blocked) — try it on one id first.*
 
+### Review-sentiment model (prototype: TF-IDF + logistic regression)
+
+One small trained model predicts **negative / mixed / positive** from review text. VADER and all other analytics are unchanged.
+
+```powershell
+.\.venv313\Scripts\activate
+pip install -r requirements.txt            # adds scikit-learn
+python scripts\train_sentiment.py          # trains on data\raw\reviews.csv, writes models\sentiment\
+python scripts\train_sentiment.py evaluate # prints models\sentiment\evaluation.md
+python run_web.py                          # Audience → "Review sentiment · trained model"
+python -m pytest -q
+```
+
+- **Labels** come from the reviewer's own score (1–4 negative, 5–6 mixed, 7–10 positive). The model predicts that rating-derived category from text; it is not a verified human sentiment label.
+- **Preparation:** the CSV is streamed in 5,000-row chunks and not modified. Rows with an invalid score, missing or short text, a repeated id, or an exact duplicate text are dropped. The `Overall 8 Story 7 …` score table at the start of Kaggle texts is stripped because it reveals the label.
+- **Split:** by title (`anime_uid`, seeded): 20% of titles are held out, so the test measures unseen titles. TF-IDF and the classifier are fitted on the training titles only. Near-duplicate texts across different titles are not detected.
+- **Report:** accuracy, macro F1, per-class precision/recall/F1, confusion matrix, majority-class baseline → `models/sentiment/evaluation.md`.
+- **API:** `POST /api/ml/sentiment` with `{"text": "..."}` → label + class probabilities (422 for empty text, 503 if no model). The app loads the saved model once and never retrains.
+- International reviews with unknown location: **not Indian audience sentiment**.
+
 ## 4. Methods (what the numbers mean)
 
 - **Trend momentum** — recent window = last 12 weeks (adjustable) before the latest observation; baseline = the 12 weeks before. Change = mean(recent) − mean(baseline); % only when baseline > 0. Fewer than 6 observations in a window → *insufficient*, not ranked. Missing weeks are never filled.
 - **Visibility vs momentum** — level = recent mean; quadrants split at the median of the compared series. Only meaningful for series on a shared scale.
-- **Sentiment** — VADER (Hutto & Gilbert 2014), a published rule-based English lexicon, used as-is. Not trained or evaluated by this project; no accuracy is claimed. Whole-review labels prefer the reviewer's own score when present.
+- **Sentiment** — VADER (Hutto & Gilbert 2014), a published rule-based English lexicon, used as-is. Not trained or evaluated by this project; no accuracy is claimed. Whole-review labels prefer the reviewer's own score when present. Separately, the trained prototype model above predicts a rating-derived category from text (shown only on Audience).
 - **Aspects** — sentence-level keyword taxonomy (14 aspects, editable in `src/theme_extraction.py`) + sentence sentiment. A stance needs ≥3 polar mentions.
 - **Hidden Gems candidates** — ≥5 reviews, ≥1 mostly-praised aspect, and either a criticised/divided aspect or ≥30% mixed/negative reviews. The *contrast index* is experimental and unvalidated. Candidates are things to investigate, never "underrated" verdicts.
 - **Creative concepts** — rules-based (theme → design levers + seeded generic genre blocks). No external AI service is used.

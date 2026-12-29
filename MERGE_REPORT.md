@@ -72,7 +72,7 @@ New components (tables, charts, forms, Nori, quotes) live in `web/aniscope.css` 
 - **Catalog:** 41,537 records keyed by `aniscope_catalog_id`. Trend observations already use these IDs. All 25 tracked titles resolve to catalog records in the running app, labelled e.g. "Sousou no Frieren (TV, 2023)".
 - **Your review store was not available in this workspace.** Your note mentions ~48,105 reviews across 3,451 titles, with 13 of the 25 tracked titles linked. That store was not uploaded, so I could not confirm those figures.
 - **What the app does with it:** reads `data/processed/review_evidence.csv` and the analysis cache from your machine through the unchanged pipeline. Titles without linked reviews show the "No linked review evidence" state, and the Evidence Coverage board counts them; nothing is filled in.
-- **How review screens were checked:** with a clearly-labelled synthetic store in a separate scratch folder (the source shows as "SYNTHETIC scale test"). It is not in the package.
+- **How review screens were checked:** with a clearly-labelled synthetic review store (the source shows as "SYNTHETIC scale test"). It is not included in the repository.
 
 ## 6. Tests
 
