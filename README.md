@@ -3,8 +3,9 @@ title: AniScope AI
 emoji: 🎌
 colorFrom: yellow
 colorTo: red
-sdk: docker
-app_port: 7860
+sdk: gradio
+app_file: hf_app.py
+python_version: "3.12"
 pinned: false
 ---
 
@@ -80,7 +81,7 @@ The app opens at http://localhost:8501. If the catalog is missing, the Command C
 
 **Render (easiest):** sign in at render.com → **New → Blueprint** → paste this repo's URL → **Apply**. `render.yaml` sets everything up (installs `requirements-web.txt`, starts `python run_web.py`, health check `/api/status`). The site goes live at `https://aniscope-ai.onrender.com` (or similar) in a few minutes. Free instances sleep after 15 minutes idle; the first visit then takes ~1 minute to wake.
 
-**Hugging Face Spaces (free, no card):** create a Space with SDK = Docker, then upload all the repository files (the settings block at the top of this README tells Hugging Face to build the `Dockerfile` on port 7860). Railway or any Docker host can use the same `Dockerfile`.
+**Hugging Face Spaces (free, no card):** create a Space with SDK = Gradio (Blank), then upload all the repository files. The settings block at the top of this README tells Hugging Face to run `hf_app.py`, which serves the full web app on port 7860. Railway or any Docker host can use the `Dockerfile` instead.
 
 Notes: the hosted app uses the data committed in `data/`. `reviews.csv` (683 MB) is not in the repo, so review-based screens show their "no linked review evidence" state online until a review store is added. The workspace file is reset whenever the host restarts.
 
